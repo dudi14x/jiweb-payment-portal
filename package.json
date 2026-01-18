@@ -1,0 +1,15 @@
+{
+  "name": "jiweb-payment-portal",
+  "version": "1.0.0",
+  "description": "Bank Muscat JIWEB Payment Portal",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.4.5",
+    "body-parser": "^1.20.2"
+  }
+}
